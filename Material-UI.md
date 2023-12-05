@@ -13,18 +13,5 @@ npm install @mui/icons-material
 ## 3. Use Material-UI Components
 After installing Material-UI, you can start using its components in your React components. Here's a simple example:
 
-import React from 'react';
-import Button from '@mui/material/Button';
-
-function App() {
-  return (
-    <div>
-      <Button variant="contained" color="primary">
-        Hello World
-      </Button>
-    </div>
-  );
-}
-
-export default App;
+![Screenshot (491)](https://github.com/carlosmedinagithub/React-Resources/assets/153004084/a8fc5a96-d5ed-4388-9b08-fc38cec3bcd6)
 
